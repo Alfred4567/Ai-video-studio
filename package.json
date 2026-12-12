@@ -1,0 +1,8 @@
+{
+  "name": "vibemval",
+  "version": "0.1.0",
+  "description": "AI video clipper, image and video generator, and editor. Runs locally with Node and FFmpeg.",
+  "private": true,
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
